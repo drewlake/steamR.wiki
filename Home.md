@@ -4,6 +4,6 @@
 
 [Game Data](https://github.com/drewlake/steamR/wiki/Game-Data)    Game Data  
 [Gameprice](https://github.com/drewlake/steamR/wiki/Game-Price)   Game Price  
-games	Steam Games
-glbachieve	Global achievement percentage for a game
-gnews	Latest news for a game
+[Games]	(https://github.com/drewlake/steamR/wiki/Games)Steam Games  
+glbachieve	Global achievement percentage for a game  
+gnews	Latest news for a games

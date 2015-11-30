@@ -1,6 +1,6 @@
 # Welcome to the steamR wiki!#
 
-# Help Pages #####
+# Help Pages ##
 
 gamedata	Game Data
 gameprice	Game Price

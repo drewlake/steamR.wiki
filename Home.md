@@ -1,5 +1,9 @@
-# Header 1 #
-Welcome to the steamR wiki!
+# Welcome to the steamR wiki!#
 
+# Help Pages ##
 
-Nothing here yet, still under development
+gamedata	Game Data
+gameprice	Game Price
+games	Steam Games
+glbachieve	Global achievement percentage for a game
+gnews	Latest news for a game

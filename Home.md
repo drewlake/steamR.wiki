@@ -1,6 +1,6 @@
- #Welcome to the steamR wiki!#
+# Welcome to the steamR wiki! #
 
- #Help Pages ##
+# Help Pages ##
 
 [Game Data](https://github.com/drewlake/steamR/wiki/Game-Data)    Game Data
 [Gameprice](https://github.com/drewlake/steamR/wiki/Game-Price)   Game Price
